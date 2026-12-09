@@ -1,0 +1,69 @@
+/* [AI:GPT-6.2 | 2026-12-08] */
+:root, [data-bs-theme="dark"] {
+    color-scheme: dark;
+    --sparkles-bg: #0d0b14;
+    --sparkles-surface: #1c1629;
+    --sparkles-gold: #d4af37;
+    --sparkles-purple: #9b59d0;
+    --sparkles-text: #f5f3fa;
+    --sparkles-muted: #c1b5d1;
+    --sparkles-border: #443650;
+    --bs-body-bg: var(--sparkles-bg);
+    --bs-body-color: var(--sparkles-text);
+    --bs-secondary-color: var(--sparkles-muted);
+    --bs-secondary-bg: var(--sparkles-surface);
+    --bs-tertiary-bg: #241c33;
+    --bs-border-color: var(--sparkles-border);
+    --bs-link-color: #d6b0ff;
+    --bs-link-color-rgb: 214, 176, 255;
+    --bs-link-hover-color: #f3d778;
+    --bs-link-hover-color-rgb: 243, 215, 120;
+}
+body.sparkles {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: radial-gradient(ellipse at 80% 0, #281638 0, transparent 42rem), var(--sparkles-bg);
+    color: var(--sparkles-text);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.65;
+}
+.sparkles-shell { width: min(1200px, calc(100% - 3rem)); margin-inline: auto; }
+.sparkles-header { background: #14101e; border-bottom: 1px solid var(--sparkles-border); }
+.sparkles-nav { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding-block: 1.35rem; }
+.sparkles-brand { display: inline-flex; gap: .8rem; align-items: center; color: var(--sparkles-gold); font: 700 clamp(1.15rem, 2.4vw, 1.65rem)/1.2 Georgia, serif; text-decoration: none; }
+.sparkles-brand small { display: block; margin-top: .35rem; font: 500 .68rem/1.4 system-ui, sans-serif; letter-spacing: .13em; text-transform: uppercase; color: var(--sparkles-muted); }
+.sparkles-mark { font-size: 2.5rem; line-height: 1; text-shadow: 0 0 1.25rem #d4af3740; }
+.sparkles-links { display: flex; flex-wrap: wrap; align-items: center; gap: 1.1rem; list-style: none; margin: 0; padding: 0; }
+.sparkles-links form { margin: 0; }
+.sparkles-links a, .sparkles-link-button { color: var(--sparkles-text); text-decoration: none; font: inherit; font-size: .95rem; background: none; border: 0; padding: 0; }
+.sparkles-links a:hover, .sparkles-link-button:hover { color: var(--sparkles-gold); }
+.sparkles-links .sparkles-join { border: 1px solid var(--sparkles-gold); border-radius: .4rem; padding: .45rem .85rem; color: var(--sparkles-gold); }
+.sparkles-main { flex: 1; padding-block: clamp(2rem, 5vw, 4rem); min-width: 0; }
+.sparkles h1, .sparkles h2, .sparkles h3 { color: var(--sparkles-gold); font-family: Georgia, "Times New Roman", serif; font-weight: 600; line-height: 1.25; }
+.sparkles h1 { font-size: clamp(2rem, 4.2vw, 3.2rem); letter-spacing: -.025em; }
+.sparkles h4, .sparkles h5, .sparkles h6 { color: #e5c6ff; }
+.sparkles img { max-width: 100%; height: auto; }
+.sparkles .card, .sparkles .list-group-item, .sparkles .modal-content, .sparkles .accordion-item { background-color: var(--sparkles-surface); border-color: var(--sparkles-border); }
+.sparkles .btn-primary { --bs-btn-bg: #713b9d; --bs-btn-border-color: #a66bd9; --bs-btn-hover-bg: #8750b4; --bs-btn-hover-border-color: #d6b0ff; --bs-btn-active-bg: #603184; --bs-btn-active-border-color: #d6b0ff; }
+.sparkles .form-control, .sparkles .form-select { background-color: #15101f; color: var(--sparkles-text); border-color: #69567a; }
+.sparkles .form-control:focus, .sparkles .form-select:focus { border-color: #b783e2; box-shadow: 0 0 0 .2rem #9b59d030; }
+.sparkles :focus-visible { outline: 2px solid #f3d778; outline-offset: 3px; }
+.sparkles .table { --bs-table-bg: transparent; --bs-table-color: var(--sparkles-text); --bs-table-border-color: var(--sparkles-border); --bs-table-striped-bg: #ffffff08; --bs-table-hover-bg: #ffffff0c; }
+.sparkles table { max-width: 100%; overflow-wrap: anywhere; }
+.sparkles pre { background: #15101f; border: 1px solid var(--sparkles-border); padding: 1rem; border-radius: .5rem; overflow-x: auto; }
+.sparkles blockquote { border-left: 3px solid var(--sparkles-purple); padding-left: 1rem; color: var(--sparkles-muted); }
+.sparkles-footer { background: #14101e; border-top: 1px solid var(--sparkles-border); padding-block: 2rem; color: var(--sparkles-muted); }
+.sparkles-footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
+.sparkles-footer strong { color: var(--sparkles-gold); font-family: Georgia, serif; }
+.sparkles-footer p { margin: .3rem 0 0; font-size: .875rem; }
+.sparkles-skip { position: absolute; top: .5rem; left: .5rem; transform: translateY(-200%); padding: .5rem 1rem; background: var(--sparkles-surface); z-index: 1000; }
+.sparkles-skip:focus { transform: none; }
+@media (max-width: 760px) {
+    .sparkles-shell { width: calc(100% - 2rem); }
+    .sparkles-nav { flex-direction: column; align-items: flex-start; gap: 1rem; }
+    .sparkles-links { gap: .75rem 1rem; }
+    .sparkles-footer-inner { flex-direction: column; }
+}
+/* [End AI:GPT-6.2] */
